@@ -30,7 +30,7 @@ Identificar e analisar os principais fatores associados aos preços dos veículo
 - Matplotlib
 - Jupyter Notebook
 - Streamlit
-- SQLite (opcional)
+- SQLite
 
 ## Base de dados
 
