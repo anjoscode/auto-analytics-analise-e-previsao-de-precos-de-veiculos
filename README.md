@@ -36,10 +36,6 @@ Identificar e analisar os principais fatores associados aos preços dos veículo
 
 [fipeX — Veículos Brasil](https://huggingface.co/datasets/alanwgt/fipex-veiculos-brasil)
 
-## Status
-
-Em desenvolvimento.
-
 ## Autor
 
 Matheus Henrique Rocha Torres Pereira dos Anjos
