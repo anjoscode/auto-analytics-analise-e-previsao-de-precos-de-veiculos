@@ -1,6 +1,3 @@
-## **README.md atualizado**
-
-```
 
 # Auto Analytics — Análise de Preços de Veículos
 
@@ -9,7 +6,7 @@
 
 ## Sobre o projeto
 
-Trabalho final do curso de Programação em Python para Data Science, voltado à análise de dados históricos da Tabela FIPE.
+Trabalho final voltado à análise de dados históricos da Tabela FIPE, aplicando os conhecimentos adquiridos durante o curso.
 
 ## Objetivo
 
@@ -46,7 +43,3 @@ Em desenvolvimento.
 ## Autor
 
 Matheus Henrique Rocha Torres Pereira dos Anjos
-
-```
-
-Pode copiar esse conteúdo diretamente para o arquivo `README.md` do repositório no GitHub.
