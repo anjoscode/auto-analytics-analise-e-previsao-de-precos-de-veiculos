@@ -1,4 +1,3 @@
-
 # Auto Analytics — Análise de Preços de Veículos
 
 **Curso:** Programação em Python para Data Science  
@@ -28,13 +27,17 @@ Identificar e analisar os principais fatores associados aos preços dos veículo
 - Pandas
 - NumPy
 - Matplotlib
+- Seaborn
 - Jupyter Notebook
-- Streamlit
-- SQLite
+- Dash
+- Plotly
+- PyArrow
 
 ## Base de dados
 
 [fipeX — Veículos Brasil](https://huggingface.co/datasets/alanwgt/fipex-veiculos-brasil)
+
+Foram utilizados dados de automóveis referentes aos meses de janeiro e julho, entre 2021 e 2025.
 
 ## Autor
 
