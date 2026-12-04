@@ -1,7 +1,9 @@
 pandas
 numpy
 matplotlib
+seaborn
 jupyter
 ipykernel
-streamlit
 pyarrow
+dash>=3.0
+plotly
